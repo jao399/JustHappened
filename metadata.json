@@ -1,0 +1,6 @@
+{
+  "name": "JustHappened",
+  "description": "JustHappened is a private 'black box' for Android phones. It records important device events locally and explains what likely caused unusual phone behavior.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
